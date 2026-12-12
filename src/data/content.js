@@ -67,7 +67,7 @@ PROJECTS.push({
   description:
     "Upload a vehicle owner's manual and ask questions in plain English. A RAG system with adaptive retrieval (BM25 + dense search, query routing) returns step-by-step answers with exact manual page citations, and abstains when the evidence is too weak.",
   tech: ["FastAPI", "LangChain", "ChromaDB", "Next.js", "Ollama", "Docker"],
-  github: "https://github.com/KALITH2006/vehicle-manual-assistant",
+  github: "https://github.com/KALITH2006/Smart_Automobile_User_Manual_Assistant",
   demo: null,
 });
 
